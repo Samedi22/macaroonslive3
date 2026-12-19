@@ -1,0 +1,814 @@
+@media (width < 1814px) {
+    .container {
+        padding-right: 15px;
+        padding-left: 15px;
+    }
+
+    .strawberry-right {
+        right: 150px;
+        bottom: 150px;
+    }
+}
+
+@media (width < 1305px) {
+    .strawberry-right {
+        right: 0;
+        bottom: 150px;
+    }
+}
+
+@media (width < 1163px) {
+    .product-button .button {
+        width: 100px;
+        height: 40px;
+        right: 10px;
+        bottom: 30px;
+        font-size: 16px;
+    }
+}
+
+@media (width < 1100px) {
+    .order .order-all {
+        order: -1;
+    }
+
+    .order .order-image .macaroon-form {
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+@media (width < 1069px) {
+    .advantage {
+        align-items: center;
+    }
+
+    .advantages .container {
+        grid-template-columns: 250px 250px 250px;
+        justify-content: center;
+        align-items: start;
+    }
+
+    .advantage-text {
+        width: 100%;
+        text-align: center;
+    }
+
+    .advantage-tittle {
+        text-align: center;
+    }
+}
+
+@media (width < 1023px) {
+    .products-slider .slick-list {
+        padding-top: 90px;
+    }
+
+    .product-button .button {
+        width: 130px;
+        height: 45px;
+        right: 30px;
+        bottom: 30px;
+        font-size: 18px;
+    }
+
+    .products-slider .product picture {
+        width: 300px;
+        height: 217px;
+        top: -100px;
+    }
+
+    .products-prev,
+    .products-next {
+        top: 215px;
+    }
+}
+
+@media (width < 1018px) {
+    .main-image {
+        max-width: 500px;
+    }
+
+    .main-image img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .information-image {
+        max-width: 400px;
+    }
+
+    .information-image img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .order .order-image .macaroon-form {
+        position: absolute;
+        right: 0;
+        bottom: -80px;
+    }
+
+    .order .container {
+        position: relative;
+    }
+
+    .strawberry-left {
+        right: 300px;
+        top: 250px;
+    }
+
+    .strawberry {
+        position: absolute;
+    }
+}
+
+@media (width < 980px) {
+    .main-image {
+        max-width: 450px;
+    }
+}
+
+@media (width < 963px) {
+    .information-image {
+        max-width: 350px;
+    }
+}
+
+@media (width < 933px) {
+    .main-image {
+        max-width: 400px;
+    }
+
+    .advantages .container {
+        grid-template-columns: 300px 300px;
+    }
+}
+
+@media (width < 913px) {
+    .information-image {
+        max-width: 330px;
+    }
+
+    .products h2 {
+        font-size: 45px;
+    }
+
+    .product-tittle {
+        font-size: 18px;
+    }
+
+    .product-quantify,
+    .product-price {
+        font-size: 15px;
+    }
+}
+
+@media (width < 893px) {
+    .main-image {
+        width: 530px;
+        top: 120px;
+        right: 170px;
+    }
+
+    .information .container {
+        justify-content: center;
+    }
+
+    .information-tittle h2 {
+        text-align: center;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .information-text {
+        text-align: center;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        margin-bottom: 30px;
+    }
+
+    .information-image img {
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+@media (width < 769px) {
+    .container {
+        max-width: 728px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+
+    .main-image {
+        max-width: 530px;
+        top: 320px;
+        right: 425px;
+    }
+
+    .main .container {
+        padding-bottom: 220px;
+    }
+
+    .header {
+        margin-bottom: 0;
+    }
+
+    .main-info-tittle h1 {
+        margin-bottom: 73px;
+    }
+
+    .main-info-text {
+        margin-bottom: 47px;
+    }
+
+    .header .contacts {
+        display: none;
+    }
+
+    .menu {
+        margin-left: 75px;
+    }
+
+    .header .container {
+        justify-content: left;
+    }
+
+    .information-left {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .information h2 {
+        max-width: 475px;
+        display: grid;
+        place-items: center;
+        font-size: 45px;
+        line-height: 55px;
+    }
+
+    .information-text {
+        max-width: 680px;
+        font-size: 18px;
+    }
+
+    .advantages .container {
+        grid-template-columns: 215px 215px;
+        gap: 65px;
+        margin-top: 0;
+    }
+
+    .container .order-all {
+        order: -1;
+    }
+
+    .order-all h2 {
+        font-size: 45px;
+        font-weight: normal;
+        margin-bottom: 50px;
+    }
+
+    .order-text {
+        font-size: 18px;
+        line-height: 28px;
+        width: 403px;
+        margin-bottom: 48px;
+    }
+
+    .order .container {
+        align-items: flex-end;
+    }
+
+    .strawberry {
+        z-index: -100;
+    }
+
+    .strawberry-right {
+        right: 200px;
+        top: 150px;
+    }
+
+    .strawberry-left {
+        right: 300px;
+        top: 250px;
+    }
+
+    .order .order-image .macaroon-form {
+        max-width: 350px;
+        z-index: -999;
+    }
+
+    .products-slider .slick-list {
+        padding-top: 85px;
+    }
+
+    .products-slider .product {
+        height: 250px;
+    }
+
+    .products-prev,
+    .products-next {
+        top: 210px;
+        width: 25px;
+        height: 35px;
+    }
+}
+
+@media (width < 684px) {
+    .main-image {
+        max-width: 450px;
+    }
+}
+
+@media (width < 597px) {
+    .menu ul li {
+        margin: 0 18px;
+    }
+}
+
+@media (width < 588px) {
+    .main-image {
+        max-width: 500px;
+        top: 450px;
+        right: 570px;
+    }
+
+    .menu ul li {
+        margin: 0 18px;
+    }
+
+    .menu {
+        margin-left: 60px;
+    }
+
+    .main .container {
+        padding-bottom: 350px;
+    }
+
+    .main-info-tittle h1 {
+        font-size: 50px;
+        margin: 10px 0 65px;
+    }
+
+    .main-info-text {
+        font-size: 17px;
+        margin-bottom: 40px;
+    }
+
+    .main-info-and-image {
+        place-items: center;
+        text-align: center;
+    }
+
+    .button {
+        font-size: 17px;
+    }
+
+    .order .order-image .macaroon-form {
+        display: none;
+    }
+
+    .strawberry-right {
+        display: none;
+    }
+
+    .strawberry-left {
+        right: 0;
+        top: 180px;
+    }
+
+    .menu ul li {
+        margin: 0 15px;
+    }
+}
+
+@media (width < 569px) {
+    .main-info-tittle h1 {
+        max-width: 400px;
+    }
+
+    .main {
+        width: 100%;
+    }
+
+    .main-image img{
+        right: 500px;
+        display: grid;
+        place-items: center;
+        position: relative;
+        top: auto;
+        right: auto;
+        left: auto;
+        margin-top: 50px;
+    }
+
+
+    .menu ul a {
+        font-size: 13px;
+    }
+
+    .menu {
+        margin-left: 50px;
+    }
+
+    .footer .container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer {
+        padding: 50px 0;
+    }
+
+    .footer .logo {
+        order: 1;
+        text-align: center;
+        margin-bottom: 39px;
+    }
+
+    .footer .contacts {
+        order: 2;
+        margin-bottom: 40px;
+    }
+
+    .instagram img {
+        order: 3;
+        margin-bottom: 15px;
+    }
+
+    .instagram-text {
+        order: 4;
+        margin-bottom: 39px;
+    }
+
+    .footer-left .rights {
+        display: none;
+    }
+
+    .rights-open {
+        display: block;
+        order: 5;
+    }
+}
+
+@media (width < 517px) {
+    .menu {
+        margin-left: 30px;
+    }
+
+    .main-info-tittle h1 {
+        max-width: 400px;
+        margin-bottom: 55px;
+    }
+
+    .main-image {
+        max-width: 450px;
+        top: 470px;
+        right: 450px;
+    }
+
+    .main-info-text {
+        margin-bottom: 30px;
+    }
+
+    .menu ul li {
+        margin: 0 13px;
+    }
+
+    .products h2 {
+        font-size: 38px;
+    }
+}
+
+@media (width < 500px) {
+    body {
+        overflow-x: hidden;
+    }
+
+    .main {
+        width: 100%;
+        overflow: hidden;
+    }
+
+    .main .container {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+        padding: 0 15px;
+    }
+
+    .main-info {
+        display: block;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .main-info-and-image {
+        display: block;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .main-info-tittle {
+        width: 100%;
+    }
+
+    .main-info-tittle h1 {
+        width: 100%;
+        max-width: 100%;
+        font-size: 38px;
+        line-height: 1.2;
+        margin-bottom: 35px;
+        overflow-wrap: break-word;
+    }
+
+    .main-info-text {
+        width: 100%;
+        max-width: 100%;
+        font-size: 17px;
+        line-height: 1.4;
+        margin-bottom: 35px;
+        text-align: center;
+    }
+
+    .main-info-action {
+        width: 100%;
+        max-width: 318px;
+        box-sizing: border-box;
+    }
+
+    .main-image {
+        position: relative;
+        display: grid;
+        place-items: center;
+        width: 100%;
+        max-width: 100%;
+        margin: 30px auto 0;
+        box-sizing: border-box;
+        right: auto;
+        top: auto;
+        left: auto;
+    }
+
+    .main-image::before,
+    .main-image::after {
+        width: 160px;
+        height: 160px;
+    }
+
+    .main-image img {
+        display: block;
+        width: 85%;
+        max-width: 400px;
+        height: auto;
+        margin: 0 auto;
+    }
+
+    .main .container {
+        padding-bottom: 0;
+    }
+
+    .order .container {
+        display: block;
+    }
+
+    .order-all {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .order h2 {
+        width: 100%;
+        font-size: 30px;
+        margin-bottom: 50px;
+    }
+
+    .order-text {
+        width: 100%;
+        font-size: 16px;
+        line-height: 23px;
+        margin-bottom: 60px;
+    }
+
+    .order-form-wrapper {
+        width: 100%;
+        max-width: 318px;
+    }
+
+    .order-form {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .order-form-tittle {
+        display: block;
+        width: 100%;
+        font-size: 18px;
+        margin-bottom: 20px;
+    }
+
+    .order-form-input {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .order-form-text {
+        font-size: 15px;
+    }
+
+    .order-form .button {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        font-size: 18px;
+    }
+
+    .order {
+        padding: 100px 0 75px;
+    }
+}
+
+@media (width < 497px) {
+    .advantages .container {
+        grid-template-columns: 185px 185px;
+        gap: 50px;
+    }
+
+    .advantage-tittle {
+        font-size: 19px;
+    }
+
+    .advantage-text {
+        font-size: 14px;
+    }
+}
+
+@media (width < 560px) {
+    .menu {
+        display: none;
+    }
+
+    .burger {
+        display: flex;
+    }
+
+    .menu .close {
+        display: flex;
+        width: 24px;
+        height: 24px;
+        fill: #ffffff;
+        position: absolute;
+        top: 30px;
+        right: 30px;
+    }
+
+    .menu.open {
+        display: grid;
+        place-items: center;
+        position: fixed;
+        background: #00000099;
+        z-index: 100;
+        width: 100%;
+        height: 100%;
+        top: 0;
+        left: 0;
+        margin: 0;
+    }
+
+    .menu.open ul {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .menu.open ul li a {
+        font-size: 30px;
+        color: #fff;
+    }
+
+    .header .container {
+        justify-content: space-between;
+        align-items: center;
+    }
+}
+
+@media (width < 432px) {
+    .products h2 {
+        font-size: 35px;
+    }
+}
+
+@media (width < 416px) {
+    .advantage-tittle {
+        font-size: 18px;
+    }
+
+    .advantages .container {
+        grid-template-columns: 165px 165px;
+        gap: 40px;
+    }
+
+    .products h2 {
+        font-size: 32px;
+    }
+}
+
+@media (width < 376px) {
+    .main-image img {
+        max-width: 250px;
+    }
+
+    .main-info-tittle h1 {
+        font-size: 32px;
+        line-height: 40px;
+        margin-bottom: 39px;
+        width: 100%;
+    }
+
+    .main-info {
+        width: 100%;
+        font-size: 16px;
+        line-height: 23px;
+        margin-bottom: 39px;
+    }
+
+    .information-tittle h2 {
+        font-size: 30px;
+        margin-bottom: 40px;
+        width: 100%;
+    }
+
+    .information-text {
+        font-size: 16px;
+        max-width: 343px;
+        margin-bottom: 60px;
+    }
+
+    .advantages .container {
+        margin-top: 65px;
+        gap: 20px;
+    }
+
+    .advantage-text {
+        font-size: 13px;
+    }
+
+    .products h2 {
+        font-size: 30px;
+    }
+
+    .product-tittle {
+        font-size: 18px;
+    }
+
+    .product-price,
+    .product-quantify {
+        font-size: 15px;
+    }
+
+    .order {
+        padding: 80px 0 60px;
+    }
+
+    .order-form-wrapper {
+        max-width: 100%;
+    }
+
+    .order-form-input {
+        height: 55px;
+        padding-left: 18px;
+        font-size: 14px;
+    }
+
+    .order-form .button {
+        height: 55px;
+        font-size: 16px;
+    }
+
+    .order-form-tittle {
+        font-size: 16px;
+    }
+}
+
+@media (width < 375px) {
+    .products-slider .product picture {
+        width: 220px;
+        height: 145px;
+        top: -70px;
+    }
+
+    .products-slider .product-button .button {
+        width: 90px;
+        height: 35px;
+        right: 10px;
+        bottom: 18px;
+        font-size: 13px;
+    }
+}
